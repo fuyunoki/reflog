@@ -14,6 +14,9 @@
     "not_found_handling": "single-page-application"
   },
 
+  // 公開先の住所。デプロイ時に reflog.fuyunoki.net の DNS と証明書だけが作られる。
+  "routes": [{ "pattern": "reflog.fuyunoki.net", "custom_domain": true }],
+
   // 既定値に任せると警告が出るうえ、将来 既定が変わったときに挙動が変わる。
   // workers.dev のサブドメインで公開し、ブランチごとのプレビュー URL も有効にする。
   "workers_dev": true,
