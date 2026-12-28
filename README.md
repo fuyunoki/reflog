@@ -3,7 +3,7 @@
 GitHub アカウントを素材に取り込み、**タイムライン（コミットグラフ）を操作して世界を修正する**体験型 Web ゲーム。
 プレイヤーが行使する能力は git のコマンド体系そのもので、遊んでいるうちに git の内部モデルが身につく。
 
-**遊ぶ: https://reflog.syu-cream2670.workers.dev**
+**遊ぶ: https://reflog.fuyunoki.net**
 
 - 構想: [docs/concept.md](docs/concept.md)
 - アーキテクチャ: [docs/architecture.md](docs/architecture.md)
